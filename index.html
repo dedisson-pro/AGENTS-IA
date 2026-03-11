@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Veille   3 : Agents IA</title>
+
+<style>
+/* ---- Couleurs principales ---- */
+:root {
+    --primary-bg: #fff5f5;      /* Fond général */
+    --header-bg: #b91c1c;       /* Rouge profond pour header */
+    --nav-bg: #f87171;          /* Rouge clair pour nav */
+    --card-bg: #ffeaea;         /* Cartes plus claires */
+    --step-bg: #fff0f0;         /* Étapes no-code/code */
+    --step-border: #b91c1c;     /* Bord gauche des étapes */
+    --text-color: #3b1a1a;      /* Texte sombre mais chaleureux */
+    --link-color: #ffffff;       /* Liens nav */
+    --link-hover: #ffd6d6;      /* Liens nav au hover */
+    --footer-bg: #b91c1c;       /* Footer */
+}
+
+/* ---- Styles généraux ---- */
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background: var(--primary-bg);
+    color: var(--text-color);
+}
+
+header {
+    background: var(--header-bg);
+    color: white;
+    padding: 25px 15px;
+    text-align: center;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+}
+
+nav {
+    background: var(--nav-bg);
+    padding: 10px;
+    text-align: center;
+    border-radius: 10px;
+    margin: 15px auto;
+    width: fit-content;
+}
+
+nav a {
+    color: var(--link-color);
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+nav a:hover {
+    color: var(--link-hover);
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 25px 20px;
+}
+
+section {
+    background: white;
+    margin-bottom: 25px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(185, 28, 28, 0.2);
+    line-height: 1.6;
+}
+
+h2, h3 {
+    color: var(--text-color);
+    margin-bottom: 10px;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+    gap: 20px;
+}
+
+.card {
+    background: var(--card-bg);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(185, 28, 28, 0.1);
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+footer {
+    background: var(--footer-bg);
+    color: white;
+    text-align: center;
+    padding: 18px;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    margin-top: 30px;
+}
+
+ul {
+    margin-left: 20px;
+}
+
+p {
+    line-height: 1.7;
+}
+
+.step-container {
+    margin: 10px 0;
+}
+
+.step-header {
+    background: #f87171;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    user-select: none;
+    transition: background 0.3s;
+}
+
+.step-header:hover {
+    background: #ef4444;
+}
+
+.step-content {
+    display: none;
+    margin-top: 5px;
+    background: var(--step-bg);
+    padding: 12px;
+    border-left: 5px solid var(--step-border);
+    border-radius: 6px;
+    line-height: 1.5;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>AGENTS IA</h1>
+<p>Agents d’Intelligence Artificielle et leurs applications</p>
+</header>
+
+<nav>
+<a href="#definition">Définition</a>
+<a href="#types">Types</a>
+<a href="#systeme">Système</a>
+<a href="#conception">Conception</a>
+<a href="#applications">Applications</a>
+<a href="#technologies">Technologies</a>
+<a href="#avenir">Futur</a>
+</nav>
+
+<div class="container">
+
+<!-- Définition -->
+<section id="definition">
+<h2>1. Qu'est-ce qu'un agent IA ?</h2>
+<p>
+Un agent d’intelligence artificielle est un système capable d’agir de manière autonome pour atteindre un objectif précis. Contrairement à un simple programme, il peut analyser son environnement, prendre des décisions et exécuter des actions adaptées à la situation.
+</p>
+<p>
+Les agents IA utilisent des modèles de langage avancés, des algorithmes de machine learning et peuvent interagir avec des outils, des bases de données ou des sites web pour accomplir leurs missions.
+</p>
+</section>
+
+<!-- Types d'agents IA -->
+<section id="types">
+<h2>2. Agents IA internes et externes</h2>
+<div class="card-grid">
+<div class="card">
+<h3>Agents IA internes</h3>
+<p>Fonctionnent à l’intérieur d’un système ou d’une application, automatisent les tâches internes.</p>
+<ul>
+<li>Exemples : gestionnaire de mails, assistant ERP/CRM</li>
+</ul>
+</div>
+<div class="card">
+<h3>Agents IA externes</h3>
+<p>Interagissent avec l’extérieur pour collecter des informations ou exécuter des actions.</p>
+<ul>
+<li>Exemples : chatbots sur site web, agents de veille, assistants de réservation</li>
+</ul>
+</div>
+</div>
+</section>
+
+<!-- Système d'agents -->
+<section id="systeme">
+<h2>3. Agents IA et système d'agents IA</h2>
+<p>Un système d’agents IA combine plusieurs agents collaboratifs pour atteindre des objectifs complexes :</p>
+<ul>
+<li>Recherche et comparaison de produits</li>
+<li>Suivi des commandes</li>
+<li>Assistance client</li>
+</ul>
+<p>Chaque agent est autonome mais échange des informations avec les autres pour améliorer l’efficacité globale.</p>
+</section>
+
+<!-- Conception interactive -->
+<section id="conception">
+<h2>4. Conception d'agents IA</h2>
+
+<div class="card-grid">
+<div class="card">
+<h3>No-Code</h3>
+<p>Créer un agent IA sans programmer, via des plateformes visuelles (Make, Zapier, Flowise, Botpress).</p>
+
+<div class="step-container">
+<div class="step-header">Étape 1 : Définir l’objectif</div>
+<div class="step-content">Déterminer le rôle de l’agent et ce qu’il doit accomplir (ex. : réponse automatique aux clients).</div>
+
+<div class="step-header">Étape 2 : Choisir la plateforme</div>
+<div class="step-content">Sélectionner une plateforme no-code adaptée au projet.</div>
+
+<div class="step-header">Étape 3 : Intégrer un modèle IA</div>
+<div class="step-content">Connecter un LLM comme ChatGPT, Claude ou Gemini pour le raisonnement et la génération de texte.</div>
+
+<div class="step-header">Étape 4 : Connecter les outils</div>
+<div class="step-content">Brancher l’agent aux emails, CRM, bases de données ou sites web nécessaires.</div>
+
+<div class="step-header">Étape 5 : Créer le workflow</div>
+<div class="step-content">Définir visuellement les actions selon différents scénarios pour que l’agent réagisse correctement.</div>
+
+<div class="step-header">Étape 6 : Tester et ajuster</div>
+<div class="step-content">Tester l’agent et corriger les erreurs.</div>
+
+<div class="step-header">Étape 7 : Optimiser</div>
+<div class="step-content">Améliorer les réponses et ajouter des données supplémentaires si nécessaire.</div>
+</div>
+</div>
+
+<div class="card">
+<h3>Codé</h3>
+<p>Créer un agent IA en codant offre plus de flexibilité et de contrôle.</p>
+
+<div class="step-container">
+<div class="step-header">Étape 1 : Définir l’objectif</div>
+<div class="step-content">Déterminer le rôle exact de l’agent et ses fonctionnalités.</div>
+
+<div class="step-header">Étape 2 : Choisir les outils de développement</div>
+<div class="step-content">Langages et frameworks adaptés : Python, Node.js, LangChain, AutoGPT.</div>
+
+<div class="step-header">Étape 3 : Intégrer un modèle IA</div>
+<div class="step-content">Connecter un LLM pour permettre à l’agent de comprendre, raisonner et générer des réponses.</div>
+
+<div class="step-header">Étape 4 : Développer les modules d’action</div>
+<div class="step-content">Créer les fonctions qui permettront à l’agent de naviguer, interagir avec des API et manipuler des données.</div>
+
+<div class="step-header">Étape 5 : Programmer la logique de l’agent</div>
+<div class="step-content">Définir le cycle Observation → Raisonnement → Action.</div>
+
+<div class="step-header">Étape 6 : Tester et corriger</div>
+<div class="step-content">Tester l’agent dans différents scénarios pour ajuster les comportements et corriger les bugs.</div>
+
+<div class="step-header">Étape 7 : Déploiement et maintenance</div>
+<div class="step-content">Mettre en production et assurer la maintenance pour améliorer fiabilité et performances.</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Applications -->
+<section id="applications">
+<h2>5. Applications des agents IA</h2>
+<ul>
+<li>Automatisation du service client</li>
+<li>Recherche intelligente d'informations</li>
+<li>Analyse de données</li>
+<li>Assistance personnelle virtuelle</li>
+<li>Automatisation des tâches web</li>
+<li>Gestion interne d’entreprise</li>
+</ul>
+</section>
+
+<!-- Technologies -->
+<section id="technologies">
+<h2>6. Technologies utilisées</h2>
+<ul>
+<li>Modèles de langage (LLM) pour comprendre et générer du texte</li>
+<li>Machine Learning pour l’adaptation et la prédiction</li>
+<li>APIs et outils externes pour interagir avec d’autres services</li>
+<li>Bases de données vectorielles pour stocker et rechercher des informations</li>
+<li>Automatisation des navigateurs pour interagir avec les interfaces web</li>
+</ul>
+</section>
+
+<!-- Futur -->
+<section id="avenir">
+<h2>7. Futur des agents IA</h2>
+<p>
+Les agents IA vont devenir omniprésents dans les applications web et mobiles. Ils permettront d’automatiser des tâches complexes, d’assister les utilisateurs et d’interagir directement avec les systèmes externes.  
+Le futur du web pourrait être dominé par des <strong>agents intelligents</strong> capables de prendre des décisions autonomes et collaboratives.
+</p>
+</section>
+
+</div>
+
+<footer>
+<p>Veille 3 - Agents IA</p>
+</footer>
+
+<script>
+// JS pour déplier/replier les étapes
+document.querySelectorAll('.step-header').forEach(header => {
+    header.addEventListener('click', () => {
+        const content = header.nextElementSibling;
+        content.style.display = content.style.display === 'block' ? 'none' : 'block';
+    });
+});
+</script>
+
+</body>
+</html>
